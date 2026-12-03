@@ -1,0 +1,23 @@
+/* TabButton styling */
+.tab-btn {
+  padding: 0.5rem 1.25rem;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.tab-btn--active {
+  background: rgba(168, 85, 247, 0.35);
+  color: white;
+  font-weight: 600;
+}
+
+.tab-btn:hover:not(.tab-btn--active) {
+  color: rgba(255, 255, 255, 0.85);
+}
