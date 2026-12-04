@@ -3,7 +3,7 @@ import figmaLogo from "../assets/Skills/figma.png";
 import canvaLogo from "../assets/Skills/canva.jpg";
 import reactLogo from "../assets/Skills/react.png";
 import flutterLogo from "../assets/Skills/Flutter.png";
-import kotlinLogo from "../assets/Skills/kotlin.png";
+import kotlinLogo from "../assets/Skills/Kotlin.png";
 import htmlLogo from "../assets/Skills/html.png";
 import cssLogo from "../assets/Skills/css.png";
 
