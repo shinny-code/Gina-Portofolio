@@ -1,6 +1,7 @@
+import { Link } from "react-router-dom";
 import type { Project } from "../data/projectsData";
 
-const ProjectCard = ({ title, description, image, tags, link }: Project) => {
+const ProjectCard = ({ title, description, image, tags, link, slug }: Project) => {
     return (
         <div className="proj-card">
             <div className="proj-imgbx">
@@ -19,7 +20,11 @@ const ProjectCard = ({ title, description, image, tags, link }: Project) => {
                     </div>
                 )}
 
-                {link && (
+                {slug ? (
+                    <Link to={`/projects/${slug}`} className="proj-link">
+                        View Project →
+                    </Link>
+                ) : link && (
                     <a href={link} className="proj-link" target="_blank" rel="noopener noreferrer">
                         View Project →
                     </a>

@@ -1,4 +1,11 @@
 import type { SkillBadgeData } from "../components/SkillBadge";
+import figmaLogo from "../assets/Skills/figma.png";
+import canvaLogo from "../assets/Skills/canva.jpg";
+import reactLogo from "../assets/Skills/react.png";
+import flutterLogo from "../assets/Skills/flutter.png";
+import kotlinLogo from "../assets/Skills/kotlin.png";
+import htmlLogo from "../assets/Skills/html.png";
+import cssLogo from "../assets/Skills/css.png";
 
 export interface SkillCategory {
   /** Nama kategori, contoh: "Front-End & Web" */
@@ -11,32 +18,41 @@ export interface SkillCategory {
  * ------------------------------------------------
  * Mau nambah skill baru?
  * - Kalau kategorinya sudah ada, tinggal tambah satu baris di dalam array `skills`:
- *     { name: "Nama Lengkap", short: "Singkatan (1-3 huruf)" },
+ *     { name: "Nama Lengkap", logo: logoImage },
  * - Kalau mau bikin kategori baru, tinggal copy satu blok { category, skills } di bawah.
+ * - Import file logo di atas dari `src/assets/Skills/`.
  */
 export const hardSkills: SkillCategory[] = [
   {
+    category: "UI/UX Design",
+    skills: [
+      { name: "Figma", logo: figmaLogo },
+      { name: "Canva", logo: canvaLogo },
+    ],
+  },
+
+  {
     category: "Front-End & Web",
     skills: [
-      { name: "HTML", short: "HT", angle: 100 },
-      { name: "CSS", short: "CS", angle: 130 },
-      { name: "React", short: "R", angle: 160 },
+      { name: "HTML", logo: htmlLogo },
+      { name: "CSS", logo: cssLogo },
+      { name: "React", logo: reactLogo },
     ],
   },
   {
     category: "Mobile Development",
     skills: [
-      { name: "Kotlin", short: "KT", angle: 250 },
-      { name: "Flutter", short: "FL", angle: 280 },
+      { name: "Kotlin", logo: kotlinLogo, angle: 250 },
+      { name: "Flutter", logo: flutterLogo, angle: 280 },
     ],
   },
-  {
-    category: "Programming Languages",
-    skills: [
-      { name: "Java", short: "JV", angle: 190 },
-      { name: "Python", short: "PY", angle: 220 },
-    ],
-  },
+  // {
+  //   category: "Programming Languages",
+  //   skills: [
+  //     // { name: "Java", short: "JV", angle: 190 },
+  //     // { name: "Python", short: "PY", angle: 220 },
+  //   ],
+  // },
 ];
 
 /**

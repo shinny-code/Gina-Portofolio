@@ -1,5 +1,6 @@
 import '../styling/Hero.css'
 import profileImg from '../assets/profile.png';
+import cvFile from '../assets/CV/CV-Sintani Gina Lestari.pdf';
 import {motion} from "framer-motion"
 import { TypeAnimation } from 'react-type-animation';
 
@@ -50,9 +51,14 @@ function Hero(){
                     </a>
 
                     {/* Download CV Button */}
-                    <a href="/" className="btn-secondary">
+                    <a
+                        href={cvFile}
+                        download="CV-Sintani-Gina-Lestari.pdf"
+                        className="btn-secondary"
+                        aria-label="Download CV"
+                    >
                         <span className="btn-secondary-inner">
-                            Download CV
+                            Download CV UI/UX Designer
                         </span>
                     </a>
                 </div>
