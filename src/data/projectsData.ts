@@ -1,10 +1,10 @@
 import echoApp2 from "../assets/echo2.png";
 import echoApp1 from "../assets/echo1.png";
 import pijakApp from "../assets/pijak.png";
-import buddyApp from "../assets/buddy.png";
-import compwasteApp from "../assets/compwaste.png";
+// import buddyApp from "../assets/buddy.png";
+// import compwasteApp from "../assets/compwaste.png";
 import growsistantWeb from "../assets/Growsistant.png";
-import scareApp from "../assets/scare.png";
+// import scareApp from "../assets/scare.png";
 
 export type ProjectCategory = "uiux" | "web" | "mobile";
 
